@@ -1,0 +1,29 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mlapp
+*.mlappinstall
+*.mlproj
+*.mexa64
+*.mexmaci64
+*.mexw64
+slprj/
+*.slxc
+*.autosave
+codegen/
+
+# Simulink cache and derived files
+*.slx.bak
+*.mdl.bak
+
+# MATLAB data files (exclude large binaries if needed)
+# *.mat  # uncomment if .mat files should not be tracked
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
