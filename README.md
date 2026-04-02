@@ -122,8 +122,3 @@ The reference path is loaded from `USHighway.mat`, processed in `setUpModel.m` t
 This project is developed for academic purposes at Westsächsische Hochschule Zwickau. All rights reserved by the authors.
 
 ---
-
-## 📬 Contact
-
-For questions regarding this project, please contact the supervising professor:
-**Prof. Dr.-Ing. Rick Voßwinkel** — Westsächsische Hochschule Zwickau
